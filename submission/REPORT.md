@@ -1,8 +1,8 @@
 # LAB 21 · Báo cáo (1 trang)
 
-Nhóm: [điền tên thành viên] · Máy: [điền: Colab T4 / GPU / Mac / CPU] · Adapter: [điền: live do nhóm train / recorded của GV]
-Đường: [điền: LogiX / tự do: dữ liệu của nhóm, benchmark của nhóm, hay cả hai] · Model: [điền: Qwen3-0.6B hoặc model nhóm chọn]
-Repo: [điền tên repo theo SUBMISSION.md] · Thành viên và đóng góp: xem `TEAM.md`
+Nhóm: Phan Sỹ Hùng (cá nhân) · Máy: Colab T4 · Adapter: live do nhóm train
+Đường: LogiX · Model: Qwen3-0.6B
+Repo: K5-L3A-Track3-Day21-PhanSyHung-2A202603420-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
 Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: [điền, hoặc "không"]
 
 ## 1 · Mask audit
